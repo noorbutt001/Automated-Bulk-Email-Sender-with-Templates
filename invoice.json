@@ -1,0 +1,4 @@
+{
+  "subject": "Invoice #{invoice_no} from {company}",
+  "html": true
+}

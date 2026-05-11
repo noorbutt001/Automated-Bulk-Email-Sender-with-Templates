@@ -1,0 +1,38 @@
+[
+  {
+    "email": "ali@example.com",
+    "name": "Ali",
+    "company": "HK Academy",
+    "month": "July",
+    "event": "Webinar",
+    "date": "2025-08-01",
+    "location": "Online"
+  },
+  {
+    "email": "sara@example.com",
+    "name": "Sara",
+    "company": "TechCorp",
+    "month": "July",
+    "event": "Webinar",
+    "date": "2025-08-01",
+    "location": "Online"
+  },
+  {
+    "email": "john@example.com",
+    "name": "John",
+    "company": "DevHub",
+    "month": "July",
+    "event": "Webinar",
+    "date": "2025-08-01",
+    "location": "Online"
+  },
+  {
+    "email": "fatima@example.com",
+    "name": "Fatima",
+    "company": "HK Academy",
+    "month": "July",
+    "event": "Webinar",
+    "date": "2025-08-01",
+    "location": "Online"
+  }
+]

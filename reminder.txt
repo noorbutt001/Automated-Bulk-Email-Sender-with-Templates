@@ -1,0 +1,10 @@
+Hi {name},
+
+Just a friendly reminder about: {event}
+📅 Date: {date}
+📍 Location: {location}
+
+Please confirm your attendance.
+
+Regards,
+{company}

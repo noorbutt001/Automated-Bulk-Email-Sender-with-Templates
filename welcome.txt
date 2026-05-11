@@ -1,0 +1,9 @@
+Dear {name},
+
+Welcome to {company}! We're thrilled to have you on board.
+
+Your account has been created successfully.
+Feel free to reach out if you need any assistance.
+
+Best regards,
+The {company} Team
