@@ -1,0 +1,87 @@
+# 🐍 Automated Bulk Email Sender with Templates
+
+## 📌 Project Overview
+This project is a Python-based bulk email automation system that sends personalized emails to multiple recipients using SMTP.
+It uses templates, CSV/JSON contact files, and maintains email history logs.
+
+---
+
+## 🚀 Features
+
+- Send bulk emails via SMTP
+- Load contacts from CSV/JSON files
+- Email templates with placeholders ({name}, {company})
+- Personalized email generation
+- Email history tracking (Sent/Failed + Timestamp)
+- Retry mechanism for failed emails
+- Secure login using App Password
+- Modular and clean architecture
+
+---
+
+## 📂 Project Structure
+project/
+│── main.py
+│── email_sender.py
+│── template_engine.py
+│── contact_loader.py
+│── history_logger.py
+│── config.py
+│
+│── templates/
+│ └── welcome_template.txt
+│
+│── data/
+│ └── contacts.csv / contacts.json
+│
+│── history/
+│ └── email_history.json
+
+
+---
+
+## ⚙️ Installation
+
+### 1. Install Python
+Ensure Python 3.8+ is installed.
+
+### 2. Required Libraries
+```bash
+pip install secure-smtplib
+
+(Note: smtplib is built-in Python library)
+
+🔐 SMTP Setup (Gmail Example)
+Enable 2-Step Verification
+Generate App Password
+Use App Password in the system instead of normal password
+
+▶️ How to Run
+python main.py
+
+📋 Menu Options
+Send Email
+Load Contacts
+Choose Template
+View Email History
+Exit
+
+📄 Sample CSV Format
+name,email,company
+Ali,ali@example.com,HK Academy
+Sara,sara@example.com,Tech Corp
+🧩 Email Template Example
+Hello {name},
+
+Welcome to {company}. We are excited to have you onboard.
+
+Best Regards,
+Team Automation System
+📊 Email History Format
+
+Stored data includes:
+
+Email Address
+Subject
+Status (Sent / Failed)
+Timestamp
